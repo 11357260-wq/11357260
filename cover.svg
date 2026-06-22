@@ -1,0 +1,96 @@
+<svg viewBox="0 0 800 1100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1c2c"/>
+      <stop offset="45%" stop-color="#1f3a52"/>
+      <stop offset="75%" stop-color="#3c5a6e"/>
+      <stop offset="100%" stop-color="#6f8a8f"/>
+    </linearGradient>
+    <linearGradient id="mistGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cfe3e6" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#e8f1f0" stop-opacity="0.55"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fdf6d8" stop-opacity="0.95"/>
+      <stop offset="40%" stop-color="#fdf6d8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#fdf6d8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="heartGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#bfe9ff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#bfe9ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="treeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a1620"/>
+      <stop offset="100%" stop-color="#142733"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1100" fill="url(#sky)"/>
+
+  <!-- moon -->
+  <circle cx="600" cy="190" r="160" fill="url(#moonGlow)"/>
+  <circle cx="600" cy="190" r="55" fill="#f7f1d6"/>
+  <circle cx="585" cy="175" r="8" fill="#e3dcb8" opacity="0.6"/>
+  <circle cx="615" cy="205" r="5" fill="#e3dcb8" opacity="0.5"/>
+
+  <!-- far hills -->
+  <path d="M0,560 Q200,500 400,545 T800,520 L800,650 L0,650 Z" fill="#26414f" opacity="0.7"/>
+
+  <!-- back tree layer -->
+  <g fill="url(#treeGrad)" opacity="0.85">
+    <path d="M40,650 L70,520 L100,650 Z"/>
+    <path d="M120,650 L160,480 L200,650 Z"/>
+    <path d="M650,650 L690,490 L730,650 Z"/>
+    <path d="M720,650 L760,540 L800,650 Z"/>
+  </g>
+
+  <!-- mist core glow (霧之心) -->
+  <circle cx="400" cy="610" r="140" fill="url(#heartGlow)"/>
+  <circle cx="400" cy="610" r="14" fill="#e8fbff" opacity="0.9"/>
+
+  <!-- front tree silhouettes forming an archway -->
+  <g fill="#0a141d">
+    <path d="M-20,1100 L-20,560 Q40,480 110,560 L130,1100 Z"/>
+    <path d="M820,1100 L820,560 Q760,480 690,560 L670,1100 Z"/>
+    <path d="M120,1100 L150,640 Q220,560 260,640 L290,1100 Z"/>
+    <path d="M680,1100 L650,640 Q580,560 540,640 L510,1100 Z"/>
+  </g>
+
+  <!-- ground -->
+  <path d="M0,920 Q400,860 800,920 L800,1100 L0,1100 Z" fill="#0a141d"/>
+
+  <!-- lone traveler silhouette -->
+  <g fill="#05090d">
+    <ellipse cx="400" cy="935" rx="10" ry="6"/>
+    <path d="M392,935 L388,880 Q400,860 412,880 L408,935 Z"/>
+    <path d="M396,880 Q400,855 404,880 L402,860 Q400,850 398,860 Z"/>
+    <rect x="404" y="875" width="3" height="55" fill="#05090d" transform="rotate(20 404 875)"/>
+  </g>
+
+  <!-- mist layers -->
+  <rect x="0" y="700" width="800" height="400" fill="url(#mistGrad)"/>
+  <ellipse cx="200" cy="880" rx="260" ry="40" fill="#eef5f4" opacity="0.18"/>
+  <ellipse cx="560" cy="920" rx="300" ry="46" fill="#eef5f4" opacity="0.15"/>
+  <ellipse cx="400" cy="980" rx="420" ry="55" fill="#eef5f4" opacity="0.22"/>
+
+  <!-- stars -->
+  <g fill="#fdf6d8">
+    <circle cx="90" cy="100" r="2"/>
+    <circle cx="180" cy="60" r="1.5"/>
+    <circle cx="260" cy="140" r="2"/>
+    <circle cx="340" cy="70" r="1.5"/>
+    <circle cx="100" cy="220" r="1.5"/>
+    <circle cx="730" cy="90" r="2"/>
+    <circle cx="770" cy="260" r="1.5"/>
+  </g>
+
+  <!-- title -->
+  <text x="400" y="320" text-anchor="middle" font-family="'Noto Serif TC', 'PMingLiU', serif" font-size="78" fill="#f5f0dc" font-weight="700" letter-spacing="6" stroke="#1a2a33" stroke-width="2">迷霧森林</text>
+  <text x="400" y="400" text-anchor="middle" font-family="'Noto Serif TC', 'PMingLiU', serif" font-size="56" fill="#cfe7e3" font-weight="600" letter-spacing="10">的試煉</text>
+
+  <!-- subtitle -->
+  <text x="400" y="450" text-anchor="middle" font-family="'Noto Serif TC', 'PMingLiU', serif" font-size="20" fill="#9fb8bb" letter-spacing="3">一場關於勇氣、智慧與救贖的奇幻冒險</text>
+
+  <!-- decorative line -->
+  <line x1="280" y1="475" x2="520" y2="475" stroke="#9fb8bb" stroke-width="1" opacity="0.6"/>
+</svg>
