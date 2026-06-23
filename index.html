@@ -104,19 +104,129 @@ var LZString=function(){var r=String.fromCharCode,o="ABCDEFGHIJKLMNOPQRSTUVWXYZa
 		<div id="init-lacking"><p>Browser lacks capabilities required to play.</p><p>Upgrade or switch to another browser.</p></div>
 		<div id="init-loading"><div>Loading&hellip;</div></div>
 	</div>
-	<tw-storydata name="迷霧森林的試煉" startnode="1" creator="Twine" creator-version="2.12.0" format="SugarCube" format-version="2.37.3" ifid="8F2A1C3D-4B5E-4F6A-9C7D-1E2F3A4B5C6D" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css"></style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-passagedata pid="1" name="封面" tags="" position="25,25" size="100,100">&lt;div style=&quot;text-align:center&quot;&gt;
+	<tw-storydata name="迷霧森林的試煉" startnode="2" creator="Twine" creator-version="2.12.0" format="SugarCube" format-version="2.37.3" ifid="8F2A1C3D-4B5E-4F6A-9C7D-1E2F3A4B5C6D" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&display=swap');
+
+:root {
+	--mist-bg: #0c1a24;
+	--mist-bg2: #142733;
+	--mist-glow: #8fd6d0;
+	--mist-glow-soft: rgba(143, 214, 208, 0.25);
+	--mist-text: #e7eef0;
+	--mist-text-dim: #9fb8bb;
+	--mist-accent: #d9c690;
+}
+
+html, body, #story, #passages {
+	background-color: var(--mist-bg) !important;
+	color: var(--mist-text);
+}
+
+body {
+	background: radial-gradient(circle at 50% 0%, #1c3340 0%, #0c1a24 60%, #060d12 100%) !important;
+	font-family: 'Noto Serif TC', serif;
+}
+
+#story-title, #ui-bar-body #story-title {
+	font-family: 'Noto Serif TC', serif;
+	color: var(--mist-glow);
+	text-shadow: 0 0 12px var(--mist-glow-soft);
+}
+
+#ui-bar {
+	background-color: var(--mist-bg2) !important;
+	border-right: 1px solid rgba(143, 214, 208, 0.15);
+}
+
+#ui-bar-toggle, #menu-core a, #menu-story a {
+	color: var(--mist-text-dim) !important;
+}
+
+#story-caption {
+	color: var(--mist-text-dim);
+}
+
+.passage {
+	font-family: 'Noto Serif TC', serif;
+	font-size: 1.08em;
+	line-height: 1.9;
+	color: var(--mist-text);
+	max-width: 720px;
+	margin: 0 auto;
+	padding: 1em 1.2em 2.5em;
+}
+
+.passage::first-letter {
+	font-size: 1.6em;
+	color: var(--mist-glow);
+}
+
+tw-link, .link-internal, a.link-internal {
+	display: inline-block;
+	color: var(--mist-text) !important;
+	background-color: rgba(143, 214, 208, 0.08);
+	border: 1px solid rgba(143, 214, 208, 0.35);
+	border-radius: 6px;
+	padding: 0.45em 1em;
+	margin: 0.3em 0.2em 0.3em 0;
+	text-decoration: none !important;
+	transition: all 0.25s ease;
+	letter-spacing: 1px;
+}
+
+tw-link:hover, .link-internal:hover, a.link-internal:hover {
+	background-color: rgba(143, 214, 208, 0.22);
+	border-color: var(--mist-glow);
+	color: var(--mist-glow) !important;
+	box-shadow: 0 0 14px var(--mist-glow-soft);
+	transform: translateY(-1px);
+}
+
+tw-link:active, .link-internal:active {
+	transform: translateY(0);
+}
+
+.link-disabled, tw-link.link-disabled {
+	color: #5a6b6d !important;
+	border-color: #3a4648;
+	opacity: 0.6;
+}
+
+#ui-bar-body .button, #saves-list button, button {
+	font-family: 'Noto Serif TC', serif;
+	background-color: rgba(143, 214, 208, 0.08);
+	color: var(--mist-text);
+	border: 1px solid rgba(143, 214, 208, 0.35);
+	border-radius: 6px;
+}
+
+#ui-bar-body .button:hover, button:hover {
+	background-color: rgba(143, 214, 208, 0.2);
+	border-color: var(--mist-glow);
+	color: var(--mist-glow);
+}</style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-passagedata pid="1" name="StoryCaption" tags="" position="25,25" size="100,100">&lt;&lt;if $hp gte 0&gt;&gt;
+&lt;div style=&quot;text-align:center&quot;&gt;
+&lt;b&gt;體力&lt;/b&gt; $hp　&lt;b&gt;勇氣&lt;/b&gt; $courage　&lt;b&gt;智慧&lt;/b&gt; $wisdom
+&lt;/div&gt;
+&lt;&lt;/if&gt;&gt;</tw-passagedata><tw-passagedata pid="2" name="封面" tags="" position="150,25" size="100,100">&lt;div style=&quot;text-align:center&quot;&gt;
 &lt;img src=&quot;cover.svg&quot; alt=&quot;迷霧森林的試煉 封面&quot; style=&quot;max-width:420px;width:100%;border-radius:8px&quot;&gt;
 &lt;/div&gt;
 
 &lt;div style=&quot;text-align:center;margin-top:1.5em&quot;&gt;
 [[開始冒險-&gt;序章:迷霧降臨]]
-&lt;/div&gt;</tw-passagedata><tw-passagedata pid="2" name="StoryInit" tags="" position="150,25" size="100,100">&lt;&lt;set $hp = 10&gt;&gt;
+&lt;/div&gt;</tw-passagedata><tw-passagedata pid="3" name="selection {" tags="" position="275,25" size="100,100">background: var(--mist-glow-soft);
+}
+
+hr {
+	border: none;
+	border-top: 1px solid rgba(143, 214, 208, 0.25);
+	margin: 1.5em 0;
+}</tw-passagedata><tw-passagedata pid="4" name="StoryInit" tags="" position="400,25" size="100,100">&lt;&lt;set $hp = 10&gt;&gt;
 &lt;&lt;set $courage = 0&gt;&gt;
 &lt;&lt;set $wisdom = 0&gt;&gt;
 &lt;&lt;set $hasSword = false&gt;&gt;
 &lt;&lt;set $hasKey = false&gt;&gt;
 &lt;&lt;set $hasPotion = false&gt;&gt;
-&lt;&lt;set $companionSaved = false&gt;&gt;</tw-passagedata><tw-passagedata pid="3" name="序章:迷霧降臨" tags="" position="275,25" size="100,100">你叫**雷恩**,一位剛剛繼承父親遺物的年輕旅人。三天前,你的村莊被一陣詭異的迷霧吞沒,所有村民都陷入沉睡。村中長老在昏迷前留下一句話:「去森林深處,找到霧之心,否則大家永遠不會醒來。」
+&lt;&lt;set $companionSaved = false&gt;&gt;</tw-passagedata><tw-passagedata pid="5" name="序章:迷霧降臨" tags="" position="525,25" size="100,100">你叫**雷恩**,一位剛剛繼承父親遺物的年輕旅人。三天前,你的村莊被一陣詭異的迷霧吞沒,所有村民都陷入沉睡。村中長老在昏迷前留下一句話:「去森林深處,找到霧之心,否則大家永遠不會醒來。」
 
 你站在森林入口,手裡握著父親留下的舊地圖。
 
@@ -124,15 +234,15 @@ var LZString=function(){var r=String.fromCharCode,o="ABCDEFGHIJKLMNOPQRSTUVWXYZa
 	&lt;&lt;set $courage += 1&gt;&gt;
 &lt;&lt;/link&gt;&gt;
 
-[[先檢查地圖上的標記-&gt;查看地圖]]</tw-passagedata><tw-passagedata pid="4" name="查看地圖" tags="" position="400,25" size="100,100">地圖上用紅筆圈出三個地點:**枯木沼澤**、**石之祭壇**、**獵人小屋**。邊緣寫著一行小字:「智慧勝過莽撞。」
+[[先檢查地圖上的標記-&gt;查看地圖]]</tw-passagedata><tw-passagedata pid="6" name="查看地圖" tags="" position="650,25" size="100,100">地圖上用紅筆圈出三個地點:**枯木沼澤**、**石之祭壇**、**獵人小屋**。邊緣寫著一行小字:「智慧勝過莽撞。」
 
 &lt;&lt;set $wisdom += 1&gt;&gt;
 
-[[收起地圖,踏入森林-&gt;分岔路口]]</tw-passagedata><tw-passagedata pid="5" name="分岔路口" tags="" position="525,25" size="100,100">森林裡瀰漫著淡藍色的霧氣,三條小路在你面前展開。
+[[收起地圖,踏入森林-&gt;分岔路口]]</tw-passagedata><tw-passagedata pid="7" name="分岔路口" tags="" position="775,25" size="100,100">森林裡瀰漫著淡藍色的霧氣,三條小路在你面前展開。
 
 [[左邊的小路通向沼澤地-&gt;枯木沼澤]]
 [[中間的小路看起來被人踩過,通向一座小屋-&gt;獵人小屋]]
-[[右邊的小路向上,通往山丘上的石頭祭壇-&gt;石之祭壇]]</tw-passagedata><tw-passagedata pid="6" name="枯木沼澤" tags="" position="650,25" size="100,100">沼澤裡的霧氣更濃,枯死的樹木像爪子一樣伸向天空。你聽見水中傳來低沉的咕嚕聲。
+[[右邊的小路向上,通往山丘上的石頭祭壇-&gt;石之祭壇]]</tw-passagedata><tw-passagedata pid="8" name="枯木沼澤" tags="" position="900,25" size="100,100">沼澤裡的霧氣更濃,枯死的樹木像爪子一樣伸向天空。你聽見水中傳來低沉的咕嚕聲。
 
 &lt;&lt;if $wisdom gte 1&gt;&gt;
 	你想起地圖上的警告,放輕腳步,小心避開了一處看不見的泥沼陷阱。
@@ -143,7 +253,7 @@ var LZString=function(){var r=String.fromCharCode,o="ABCDEFGHIJKLMNOPQRSTUVWXYZa
 突然,一隻渾身濕滑的沼澤怪物從水中竄出!
 
 [[拔劍迎戰-&gt;沼澤怪物戰鬥]]
-[[往回跑,繞過沼澤-&gt;分岔路口2]]</tw-passagedata><tw-passagedata pid="7" name="沼澤怪物戰鬥" tags="" position="775,25" size="100,100">&lt;&lt;if $hasSword&gt;&gt;
+[[往回跑,繞過沼澤-&gt;分岔路口2]]</tw-passagedata><tw-passagedata pid="9" name="沼澤怪物戰鬥" tags="" position="1025,25" size="100,100">&lt;&lt;if $hasSword&gt;&gt;
 	你揮劍砍向怪物,劍刃在黑暗中閃著微光。經過一番激戰,怪物發出哀嚎,鑽回水底逃走了。
 	&lt;&lt;set $courage += 2&gt;&gt;
 	[[繼續前進,在沼澤深處找到一個發光的瓶子-&gt;獲得藥水]]
@@ -151,15 +261,15 @@ var LZString=function(){var r=String.fromCharCode,o="ABCDEFGHIJKLMNOPQRSTUVWXYZa
 	沒有武器的你只能赤手空拳,情況十分危險!&lt;&lt;set $hp -= 3&gt;&gt;
 	幸好怪物似乎只是想嚇退你,在你拼命掙扎後便退回了水中。
 	[[驚魂未定地離開沼澤-&gt;分岔路口2]]
-&lt;&lt;/if&gt;&gt;</tw-passagedata><tw-passagedata pid="8" name="獲得藥水" tags="" position="900,25" size="100,100">瓶子裡裝著閃著金光的液體——一瓶**治療藥水**。
+&lt;&lt;/if&gt;&gt;</tw-passagedata><tw-passagedata pid="10" name="獲得藥水" tags="" position="1150,25" size="100,100">瓶子裡裝著閃著金光的液體——一瓶**治療藥水**。
 &lt;&lt;set $hasPotion = true&gt;&gt;
 
-[[帶著藥水離開沼澤-&gt;分岔路口2]]</tw-passagedata><tw-passagedata pid="9" name="獵人小屋" tags="" position="1025,25" size="100,100">小屋的門半開著,裡面散落著獵具與骨頭。牆角有一把生鏽但依然鋒利的**獵刀**。
+[[帶著藥水離開沼澤-&gt;分岔路口2]]</tw-passagedata><tw-passagedata pid="11" name="獵人小屋" tags="" position="25,150" size="100,100">小屋的門半開著,裡面散落著獵具與骨頭。牆角有一把生鏽但依然鋒利的**獵刀**。
 
 突然你聽見地板下傳來微弱的呼救聲——「救...救我...」
 
 [[撬開地板,救出被困的人-&gt;救援同伴]]
-[[不理會聲音,直接拿走獵刀離開-&gt;拿走獵刀]]</tw-passagedata><tw-passagedata pid="10" name="救援同伴" tags="" position="1150,25" size="100,100">你用力撬開腐朽的木板,發現一個渾身是傷的年輕獵人被困在地窖裡。你把他救了出來。
+[[不理會聲音,直接拿走獵刀離開-&gt;拿走獵刀]]</tw-passagedata><tw-passagedata pid="12" name="救援同伴" tags="" position="150,150" size="100,100">你用力撬開腐朽的木板,發現一個渾身是傷的年輕獵人被困在地窖裡。你把他救了出來。
 
 「謝謝你...」他喘著氣說,「我叫**托馬斯**,森林深處有股邪惡的力量在散布迷霧,你若是要繼續前進,帶著這把**獵刀**吧,還有——小心**霧之心**附近的守護者。」
 
@@ -167,11 +277,11 @@ var LZString=function(){var r=String.fromCharCode,o="ABCDEFGHIJKLMNOPQRSTUVWXYZa
 &lt;&lt;set $companionSaved = true&gt;&gt;
 &lt;&lt;set $courage += 2&gt;&gt;
 
-[[帶著新獲得的勇氣與武器,離開小屋-&gt;分岔路口2]]</tw-passagedata><tw-passagedata pid="11" name="拿走獵刀" tags="" position="25,150" size="100,100">你拿起獵刀,呼救聲漸漸微弱下去,最終歸於寂靜。你選擇不去理會。
+[[帶著新獲得的勇氣與武器,離開小屋-&gt;分岔路口2]]</tw-passagedata><tw-passagedata pid="13" name="拿走獵刀" tags="" position="275,150" size="100,100">你拿起獵刀,呼救聲漸漸微弱下去,最終歸於寂靜。你選擇不去理會。
 &lt;&lt;set $hasSword = true&gt;&gt;
 &lt;&lt;set $courage -= 1&gt;&gt;
 
-[[帶著心中一絲不安離開小屋-&gt;分岔路口2]]</tw-passagedata><tw-passagedata pid="12" name="石之祭壇" tags="" position="150,150" size="100,100">山丘上立著一座古老的石頭祭壇,上面刻滿了你看不懂的符文。祭壇中央放著一把**生鏽的鑰匙**。
+[[帶著心中一絲不安離開小屋-&gt;分岔路口2]]</tw-passagedata><tw-passagedata pid="14" name="石之祭壇" tags="" position="400,150" size="100,100">山丘上立著一座古老的石頭祭壇,上面刻滿了你看不懂的符文。祭壇中央放著一把**生鏽的鑰匙**。
 
 &lt;&lt;if $wisdom gte 1&gt;&gt;
 	你細看符文,發現這是一句古老的咒語:「唯有心懷善念者,方能取鑰。」
@@ -179,16 +289,16 @@ var LZString=function(){var r=String.fromCharCode,o="ABCDEFGHIJKLMNOPQRSTUVWXYZa
 &lt;&lt;else&gt;&gt;
 	你不明白符文的意思,直接伸手去拿鑰匙。
 	[[伸手拿取鑰匙-&gt;強行拿取鑰匙]]
-&lt;&lt;/if&gt;&gt;</tw-passagedata><tw-passagedata pid="13" name="獲得鑰匙(順利)" tags="" position="275,150" size="100,100">鑰匙微微發光,溫和地落入你的手中。你感覺到一股安心的暖意傳遍全身。
+&lt;&lt;/if&gt;&gt;</tw-passagedata><tw-passagedata pid="15" name="獲得鑰匙(順利)" tags="" position="525,150" size="100,100">鑰匙微微發光,溫和地落入你的手中。你感覺到一股安心的暖意傳遍全身。
 &lt;&lt;set $hasKey = true&gt;&gt;
 &lt;&lt;set $wisdom += 1&gt;&gt;
 
-[[帶著鑰匙離開祭壇-&gt;分岔路口2]]</tw-passagedata><tw-passagedata pid="14" name="強行拿取鑰匙" tags="" position="400,150" size="100,100">祭壇突然震動,一道電光擊中你!&lt;&lt;set $hp -= 3&gt;&gt;
+[[帶著鑰匙離開祭壇-&gt;分岔路口2]]</tw-passagedata><tw-passagedata pid="16" name="強行拿取鑰匙" tags="" position="650,150" size="100,100">祭壇突然震動,一道電光擊中你!&lt;&lt;set $hp -= 3&gt;&gt;
 你痛苦地後退,但鑰匙還是落到了你手中。
 
 &lt;&lt;set $hasKey = true&gt;&gt;
 
-[[忍痛帶著鑰匙離開祭壇-&gt;分岔路口2]]</tw-passagedata><tw-passagedata pid="15" name="分岔路口2" tags="" position="525,150" size="100,100">霧氣越來越濃,你能感覺到森林深處有一股強大的力量在脈動。眼前出現一條通往森林中心的小徑,旁邊立著一塊石碑。
+[[忍痛帶著鑰匙離開祭壇-&gt;分岔路口2]]</tw-passagedata><tw-passagedata pid="17" name="分岔路口2" tags="" position="775,150" size="100,100">霧氣越來越濃,你能感覺到森林深處有一股強大的力量在脈動。眼前出現一條通往森林中心的小徑,旁邊立著一塊石碑。
 
 &lt;&lt;if $hp lte 3&gt;&gt;
 	你的體力已經非常低落了,若不謹慎,恐怕難以撐到最後。
@@ -198,10 +308,10 @@ var LZString=function(){var r=String.fromCharCode,o="ABCDEFGHIJKLMNOPQRSTUVWXYZa
 
 &lt;&lt;if $hasPotion&gt;&gt;
 	[[先喝下藥水恢復體力-&gt;使用藥水]]
-&lt;&lt;/if&gt;&gt;</tw-passagedata><tw-passagedata pid="16" name="使用藥水" tags="" position="650,150" size="100,100">你喝下藥水,溫暖的力量湧入四肢,&lt;&lt;set $hp += 4&gt;&gt;體力恢復了不少。
+&lt;&lt;/if&gt;&gt;</tw-passagedata><tw-passagedata pid="18" name="使用藥水" tags="" position="900,150" size="100,100">你喝下藥水,溫暖的力量湧入四肢,&lt;&lt;set $hp += 4&gt;&gt;體力恢復了不少。
 &lt;&lt;set $hasPotion = false&gt;&gt;
 
-[[繼續前往森林中心-&gt;霧之心入口]]</tw-passagedata><tw-passagedata pid="17" name="霧之心入口" tags="" position="775,150" size="100,100">一座由藤蔓與發光石頭構成的拱門出現在你面前,拱門後方光芒萬丈又帶著詭異的寒意。一個由純粹霧氣構成的人形——**霧之守護者**——擋在拱門前。
+[[繼續前往森林中心-&gt;霧之心入口]]</tw-passagedata><tw-passagedata pid="19" name="霧之心入口" tags="" position="1025,150" size="100,100">一座由藤蔓與發光石頭構成的拱門出現在你面前,拱門後方光芒萬丈又帶著詭異的寒意。一個由純粹霧氣構成的人形——**霧之守護者**——擋在拱門前。
 
 「凡人,」它的聲音如風般飄渺,「你帶著什麼來見霧之心?」
 
@@ -209,13 +319,13 @@ var LZString=function(){var r=String.fromCharCode,o="ABCDEFGHIJKLMNOPQRSTUVWXYZa
 	[[出示鑰匙-&gt;出示鑰匙]]
 &lt;&lt;/if&gt;&gt;
 [[嘗試說服守護者-&gt;說服守護者]]
-[[拔劍硬闖-&gt;硬闖拱門]]</tw-passagedata><tw-passagedata pid="18" name="出示鑰匙" tags="" position="900,150" size="100,100">你舉起發光的鑰匙,守護者的氣息瞬間平靜下來。
+[[拔劍硬闖-&gt;硬闖拱門]]</tw-passagedata><tw-passagedata pid="20" name="出示鑰匙" tags="" position="1150,150" size="100,100">你舉起發光的鑰匙,守護者的氣息瞬間平靜下來。
 
 「持有真鑰之人...看來你是值得信任的。」它向旁邊讓開了一條路。
 
 &lt;&lt;set $courage += 1&gt;&gt;
 
-[[穿過拱門-&gt;霧之心核心]]</tw-passagedata><tw-passagedata pid="19" name="說服守護者" tags="" position="1025,150" size="100,100">&lt;&lt;if $wisdom gte 2&gt;&gt;
+[[穿過拱門-&gt;霧之心核心]]</tw-passagedata><tw-passagedata pid="21" name="說服守護者" tags="" position="25,275" size="100,100">&lt;&lt;if $wisdom gte 2&gt;&gt;
 	你冷靜地說明了村莊的困境,言詞中帶著真誠的智慧。守護者沉默片刻,緩緩點頭。
 
 	「你的話語中沒有惡意,去吧。」
@@ -231,7 +341,7 @@ var LZString=function(){var r=String.fromCharCode,o="ABCDEFGHIJKLMNOPQRSTUVWXYZa
 	&lt;&lt;else&gt;&gt;
 		[[你別無選擇,只能後退重新尋找方法-&gt;分岔路口2]]
 	&lt;&lt;/if&gt;&gt;
-&lt;&lt;/if&gt;&gt;</tw-passagedata><tw-passagedata pid="20" name="硬闖拱門" tags="" position="1150,150" size="100,100">&lt;&lt;if $hasSword and $courage gte 3&gt;&gt;
+&lt;&lt;/if&gt;&gt;</tw-passagedata><tw-passagedata pid="22" name="硬闖拱門" tags="" position="150,275" size="100,100">&lt;&lt;if $hasSword and $courage gte 3&gt;&gt;
 	你與守護者展開激戰,憑著無畏的勇氣與利刃,你成功逼退了它,闖過了拱門。
 	&lt;&lt;set $hp -= 2&gt;&gt;
 	[[喘著氣穿過拱門-&gt;霧之心核心]]
@@ -243,7 +353,7 @@ var LZString=function(){var r=String.fromCharCode,o="ABCDEFGHIJKLMNOPQRSTUVWXYZa
 	&lt;&lt;else&gt;&gt;
 		[[你勉強撐住,跌跌撞撞地退回小徑-&gt;分岔路口2]]
 	&lt;&lt;/if&gt;&gt;
-&lt;&lt;/if&gt;&gt;</tw-passagedata><tw-passagedata pid="21" name="霧之心核心" tags="" position="25,275" size="100,100">你穿過拱門,眼前是一片由柔和光芒構成的空間,中央漂浮著一顆脈動的**霧之心**——它是這場迷霧的源頭,也是解除村莊詛咒的關鍵。
+&lt;&lt;/if&gt;&gt;</tw-passagedata><tw-passagedata pid="23" name="霧之心核心" tags="" position="275,275" size="100,100">你穿過拱門,眼前是一片由柔和光芒構成的空間,中央漂浮著一顆脈動的**霧之心**——它是這場迷霧的源頭,也是解除村莊詛咒的關鍵。
 
 &lt;&lt;if $hp lte 0&gt;&gt;
 	&lt;&lt;goto &quot;結局:力竭而終&quot;&gt;&gt;
@@ -257,7 +367,7 @@ var LZString=function(){var r=String.fromCharCode,o="ABCDEFGHIJKLMNOPQRSTUVWXYZa
 [[直接觸碰霧之心,釋放它的力量-&gt;結局:村莊重生]]
 &lt;&lt;if $courage gte 4&gt;&gt;
 	[[以自己的勇氣與生命力,淨化霧之心-&gt;結局:英雄的代價]]
-&lt;&lt;/if&gt;&gt;</tw-passagedata><tw-passagedata pid="22" name="結局:村莊重生" tags="" position="150,275" size="100,100">你伸手觸碰霧之心,一陣強光爆發開來。你感覺到迷霧正從整個森林、整個村莊中退去。
+&lt;&lt;/if&gt;&gt;</tw-passagedata><tw-passagedata pid="24" name="結局:村莊重生" tags="" position="400,275" size="100,100">你伸手觸碰霧之心,一陣強光爆發開來。你感覺到迷霧正從整個森林、整個村莊中退去。
 
 當你睜開眼,發現自己躺在村莊的廣場上,村民們一個個甦醒過來,臉上滿是困惑與感激。
 
@@ -269,7 +379,7 @@ var LZString=function(){var r=String.fromCharCode,o="ABCDEFGHIJKLMNOPQRSTUVWXYZa
 
 **——〈村莊重生〉結局——**
 
-[[重新開始-&gt;封面]]</tw-passagedata><tw-passagedata pid="23" name="結局:真相與救贖" tags="" position="275,275" size="100,100">你靜下心,試著用意念與霧之心溝通。漸漸地,你「聽見」了它的故事——它原本是森林的守護精靈,因為人類多年前的貪婪砍伐而傷心欲絕,化為迷霧,無意中吞噬了你的村莊。
+[[重新開始-&gt;封面]]</tw-passagedata><tw-passagedata pid="25" name="結局:真相與救贖" tags="" position="525,275" size="100,100">你靜下心,試著用意念與霧之心溝通。漸漸地,你「聽見」了它的故事——它原本是森林的守護精靈,因為人類多年前的貪婪砍伐而傷心欲絕,化為迷霧,無意中吞噬了你的村莊。
 
 你向它表達了真誠的歉意與理解,霧之心的哀傷漸漸化為溫柔的光。它輕聲說:「謝謝你...願意聽我說話的人類,已經很久沒有了。」
 
@@ -277,7 +387,7 @@ var LZString=function(){var r=String.fromCharCode,o="ABCDEFGHIJKLMNOPQRSTUVWXYZa
 
 **——〈真相與救贖〉結局,最圓滿的結局——**
 
-[[重新開始-&gt;封面]]</tw-passagedata><tw-passagedata pid="24" name="結局:英雄的代價" tags="" position="400,275" size="100,100">你深吸一口氣,將自己的勇氣與生命力灌注進霧之心。一陣劇痛襲來,但你感覺到迷霧正在迅速消散。
+[[重新開始-&gt;封面]]</tw-passagedata><tw-passagedata pid="26" name="結局:英雄的代價" tags="" position="650,275" size="100,100">你深吸一口氣,將自己的勇氣與生命力灌注進霧之心。一陣劇痛襲來,但你感覺到迷霧正在迅速消散。
 
 當村莊的人們甦醒時,他們在森林邊緣發現了昏迷不醒的你——你活下來了,但卻耗盡了大半的力氣,需要長時間休養。
 
@@ -285,7 +395,7 @@ var LZString=function(){var r=String.fromCharCode,o="ABCDEFGHIJKLMNOPQRSTUVWXYZa
 
 **——〈英雄的代價〉結局——**
 
-[[重新開始-&gt;封面]]</tw-passagedata><tw-passagedata pid="25" name="結局:力竭而終" tags="" position="525,275" size="100,100">你的體力耗盡,眼前漸漸發黑。最後一刻,你想起了村莊裡熟睡的家人與朋友的臉龐...
+[[重新開始-&gt;封面]]</tw-passagedata><tw-passagedata pid="27" name="結局:力竭而終" tags="" position="775,275" size="100,100">你的體力耗盡,眼前漸漸發黑。最後一刻,你想起了村莊裡熟睡的家人與朋友的臉龐...
 
 霧氣將你溫柔地包裹,你的意識沉入了無盡的迷霧之中,再也沒有醒來。森林依然籠罩在霧氣裡,等待著下一個勇者的到來。
 
